@@ -22,6 +22,8 @@ larp-game.workspace = true
 larp-gpu.workspace = true
 mimalloc.workspace = true
 anyhow.workspace = true
+# Static translation of AVX2/FMA/BMI/LZCNT/MOVBE title code on older CPUs (`ivy_bridge*.rs`).
+iced-x86.workspace = true
 blake3.workspace = true
 memchr.workspace = true
 clap.workspace = true
@@ -50,3 +52,6 @@ aftermath = ["larp-hle/aftermath"]
 
 [lints]
 workspace = true
+
+[dev-dependencies]
+windows-sys = { workspace = true, features = ["Win32_System_Memory"] }
