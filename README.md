@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Unofficial build for CPUs without AVX2** (Ivy Bridge, Sandy Bridge-E and similar). This is upstream [VODKA](https://github.com/skuza-oss/vodka) v0.7.0 plus one patch, and it is not supported by skuza. Download it from [Releases](https://github.com/Elzu400/vodka-ivybridge/releases); what the patch does is in [IVYBRIDGE.md](IVYBRIDGE.md). Reported working on an RTX 2060 6 GB. GTX 10 cards need the Pascal build, which this is not. Everything below is upstream's README.
+
 # VODKA
 
 **[💬 Join VODKA on Fluxer](https://fluxer.gg/KWtkSeP9)** · **[☕ Support on Ko-fi](https://ko-fi.com/skuza)**
